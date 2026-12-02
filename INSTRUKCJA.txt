@@ -1,0 +1,4 @@
+1. W repozytorium GitHub utwórz wydanie Releases z tagiem v3.8. Dodaj trzy oryginalne pliki z folderu PLIKI_PROGRAMU bez zmiany nazw. Przed publiczną dystrybucją udostępnij odpowiadające kody źródłowe zgodnie z GPL.
+2. Do głównego katalogu repozytorium wgraj index.html, style.css, .nojekyll i SHA256SUMS.txt. Nie wgrywaj folderu PLIKI_PROGRAMU do repozytorium.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Po publikacji sprawdź wszystkie przyciski.
