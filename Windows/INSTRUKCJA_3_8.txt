@@ -1,0 +1,1 @@
+Multi Multi Analyzer 3.8 dla Windows 10/11 x64.\nRozpakuj archiwum. Na komputerze z Windows i Pythonem 3.10 lub 3.11 x64 uruchom ZBUDUJ_EXE_3_8.bat.\nGotowy EXE: dist\\Multi_Multi_Analyzer_3_8.exe.\nDo uruchomienia EXE na innym komputerze Python nie jest potrzebny.\nKod sprawdzony składniowo. Gotowy EXE nie był testowany na Windows.\n

@@ -1,0 +1,22 @@
+diff --git a/pythonforandroid/build.py b/pythonforandroid/build.py
+index d88fdb1f..9f708811 100644
+--- a/pythonforandroid/build.py
++++ b/pythonforandroid/build.py
+@@ -875,7 +875,7 @@ def run_pymodules_install(ctx, arch, modules, project_dir=None,
+         base_env["PYTHONPATH"] = ctx.get_site_packages_dir(arch)
+         info('Upgrade pip to latest version')
+         shprint(sh.bash, '-c', (
+-            "source venv/bin/activate && pip install -U pip"
++            "source venv/bin/activate && pip --version"
+         ), _env=copy.copy(base_env))
+ 
+         # Install Cython in case modules need it to build:
+@@ -913,6 +913,8 @@ def run_pymodules_install(ctx, arch, modules, project_dir=None,
+                         line = '{}=={}\n'.format(module, environ[key])
+                     else:
+                         line = '{}\n'.format(module)
++                    if 'charset_normalizer-3.5.2' in line and line.startswith('https://'):
++                        line = 'charset-normalizer==3.5.2\n'
+                     fileh.write(line)
+ 
+             info('Installing Python modules with pip')

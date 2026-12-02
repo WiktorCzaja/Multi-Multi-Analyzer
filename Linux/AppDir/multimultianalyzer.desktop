@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Multi Multi Analyzer 3.8
+Comment=Analiza losowań Multi Multi
+Exec=MultiMultiAnalyzer38
+Icon=multimultianalyzer
+Categories=Utility;
+Terminal=false
